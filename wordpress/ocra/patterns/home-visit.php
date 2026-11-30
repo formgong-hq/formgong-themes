@@ -19,7 +19,7 @@
         <dt><?php esc_html_e( 'Shop', 'ocra' ); ?></dt><dd><?php esc_html_e( 'Thursday to Saturday, 10:00–18:00', 'ocra' ); ?></dd>
         <dt><?php esc_html_e( 'Classes', 'ocra' ); ?></dt><dd><?php esc_html_e( 'Saturdays, 10:00 and 15:00', 'ocra' ); ?></dd>
         <dt><?php esc_html_e( 'Address', 'ocra' ); ?></dt><dd><?php esc_html_e( 'Via dei Vasai 12', 'ocra' ); ?></dd>
-        <dt><?php esc_html_e( 'Email', 'ocra' ); ?></dt><dd><?php esc_html_e( 'hello@ocra.example', 'ocra' ); ?></dd>
+        <dt><?php esc_html_e( 'Email', 'ocra' ); ?></dt><dd><?php esc_html_e( 'hello@example.com', 'ocra' ); ?></dd>
       </dl>
     </div>
   </section>

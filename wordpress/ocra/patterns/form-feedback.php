@@ -32,7 +32,7 @@
             <div class="fgk-ends"><span><?php esc_html_e( 'Not good', 'ocra' ); ?></span><span><?php esc_html_e( 'Lovely', 'ocra' ); ?></span></div>
           </fieldset>
           <label class="fgk-field"><?php esc_html_e( 'Anything to add? (optional)', 'ocra' ); ?><textarea name="comment" rows="3" placeholder="<?php esc_attr_e( 'It arrived in one piece and…', 'ocra' ); ?>"></textarea></label>
-          <label class="fgk-field"><?php esc_html_e( 'Order email (optional)', 'ocra' ); ?><input type="email" name="email" autocomplete="email" placeholder="<?php esc_attr_e( 'giulia@mail.com', 'ocra' ); ?>"></label>
+          <label class="fgk-field"><?php esc_html_e( 'Order email (optional)', 'ocra' ); ?><input type="email" name="email" autocomplete="email" placeholder="<?php esc_attr_e( 'giulia@example.com', 'ocra' ); ?>"></label>
           <button type="submit"><?php esc_html_e( 'Send', 'ocra' ); ?></button>
           <p class="fgk-status" data-status role="status" aria-live="polite"></p>
           <div class="fgk-sent" tabindex="-1"><p class="fgk-big"><?php esc_html_e( 'Thank you.', 'ocra' ); ?></p><p class="fgk-small"><?php esc_html_e( 'It goes straight to the two of us.', 'ocra' ); ?></p><button type="button" class="fgk-ghost" data-again><?php esc_html_e( 'Send another', 'ocra' ); ?></button></div>

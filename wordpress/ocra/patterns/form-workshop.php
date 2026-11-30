@@ -51,7 +51,7 @@
           </div>
           <div data-step>
             <label class="fgk-field"><?php esc_html_e( 'Name', 'ocra' ); ?><input name="name" autocomplete="name" placeholder="<?php esc_attr_e( 'Giulia Neri', 'ocra' ); ?>" required></label>
-            <label class="fgk-field"><?php esc_html_e( 'Email', 'ocra' ); ?><input type="email" name="email" autocomplete="email" placeholder="<?php esc_attr_e( 'giulia@mail.com', 'ocra' ); ?>" required></label>
+            <label class="fgk-field"><?php esc_html_e( 'Email', 'ocra' ); ?><input type="email" name="email" autocomplete="email" placeholder="<?php esc_attr_e( 'giulia@example.com', 'ocra' ); ?>" required></label>
             <div class="fgk-nav"><button type="button" class="fgk-ghost" data-back><?php esc_html_e( 'Back', 'ocra' ); ?></button><button type="submit"><?php esc_html_e( 'Book', 'ocra' ); ?></button></div>
           </div>
           <p class="fgk-status" data-status role="status" aria-live="polite"></p>

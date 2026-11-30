@@ -3,7 +3,7 @@ Contributors: formgong
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.1
+Stable tag: 1.3.2
 License: MIT
 License URI: https://opensource.org/license/mit
 
@@ -51,6 +51,9 @@ Replace the form pattern with your form plugin's block (Appearance → Editor), 
 Yes. Remove the form patterns from the home page in Appearance → Editor.
 
 == Changelog ==
+
+= 1.3.2 =
+* Sample email addresses in the form patterns use example.com (giulia@example.com, orders@example.com, hello@example.com).
 
 = 1.3.1 =
 * The search field shows a visible focus ring (on the field's pill) for keyboard users.

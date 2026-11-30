@@ -31,7 +31,7 @@
           <ul class="fgk-list" data-files></ul>
           <div class="fgk-row">
             <label class="fgk-field"><?php esc_html_e( 'Name', 'ocra' ); ?><input name="name" autocomplete="name" placeholder="<?php esc_attr_e( 'Giulia Neri', 'ocra' ); ?>" required></label>
-            <label class="fgk-field"><?php esc_html_e( 'Email', 'ocra' ); ?><input type="email" name="email" autocomplete="email" placeholder="<?php esc_attr_e( 'giulia@mail.com', 'ocra' ); ?>" required></label>
+            <label class="fgk-field"><?php esc_html_e( 'Email', 'ocra' ); ?><input type="email" name="email" autocomplete="email" placeholder="<?php esc_attr_e( 'giulia@example.com', 'ocra' ); ?>" required></label>
           </div>
           <button type="submit"><?php esc_html_e( 'Send the idea', 'ocra' ); ?></button>
           <p class="fgk-status" data-status role="status" aria-live="polite"></p>

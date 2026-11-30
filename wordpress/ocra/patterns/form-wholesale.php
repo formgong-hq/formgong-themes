@@ -29,7 +29,7 @@
             </div>
           </fieldset>
           <label class="fgk-field"><?php esc_html_e( 'Business name', 'ocra' ); ?><input name="company" autocomplete="organization" placeholder="<?php esc_attr_e( 'Bottega Sole', 'ocra' ); ?>" required></label>
-          <label class="fgk-field"><?php esc_html_e( 'Email', 'ocra' ); ?><input type="email" name="email" autocomplete="email" placeholder="<?php esc_attr_e( 'orders@bottegasole.com', 'ocra' ); ?>" required></label>
+          <label class="fgk-field"><?php esc_html_e( 'Email', 'ocra' ); ?><input type="email" name="email" autocomplete="email" placeholder="<?php esc_attr_e( 'orders@example.com', 'ocra' ); ?>" required></label>
           <button type="submit">
             <span class="fgk-b fgk-b1"><?php esc_html_e( 'Request the price list', 'ocra' ); ?></span>
             <span class="fgk-b fgk-b2" aria-hidden="true"><?php esc_html_e( 'Sending', 'ocra' ); ?> <span class="fgk-dots"><i></i><i></i><i></i></span></span>
