@@ -3,7 +3,7 @@ Contributors: formgong
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: MIT
 License URI: https://opensource.org/license/mit
 
@@ -52,6 +52,12 @@ Yes. Remove the meal finder pattern from the home page and the three dialog patt
 
 == Changelog ==
 
+= 1.3.1 =
+* The search field shows a visible focus ring for keyboard users.
+* The skip links move keyboard focus into the content: the page's main area takes focus (tabindex="-1").
+* The SIL Open Font License text ships next to the fonts (assets/fonts/OFL.txt).
+* Sample email addresses in the form patterns use example.com.
+
 = 1.3.0 =
 * No plugin dependency: the four forms are plain layouts in core blocks (the plugin block, the CSS that hid forms without the plugin, the plugin's script events, the reviews feed and the "Powered by" and footer credits are gone). A form that is not connected says so instead of submitting. The review cards are the template's samples.
 * All visible text is translatable: the skip links, 404, blog and "nothing found" text moved from the templates into patterns, and the script's messages (the pet switch, the menu button, the meal plan, the postcode label) come from wp_localize_script().
@@ -74,9 +80,9 @@ Marrow WordPress theme, Copyright 2026 Formgong.
 Marrow is distributed under the terms of the MIT License.
 
 Figtree font, Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
-License: SIL Open Font License 1.1, https://openfontlicense.org
+License: SIL Open Font License 1.1, https://openfontlicense.org (full text in assets/fonts/OFL.txt)
 
 Unbounded font, Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
-License: SIL Open Font License 1.1, https://openfontlicense.org
+License: SIL Open Font License 1.1, https://openfontlicense.org (full text in assets/fonts/OFL.txt)
 
 Photos (assets/img, screenshot.jpg): Copyright 2026 Formgong, generated for the Marrow template with ChatGPT image generation (OpenAI), whose terms assign the output to Formgong; the animals, people and places are fictional. License: MIT, the same as the theme, https://opensource.org/license/mit Replace them with photos of your own before launch, keeping the file names.

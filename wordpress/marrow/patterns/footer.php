@@ -18,7 +18,7 @@
         <h3 style="margin-top:28px"><?php esc_html_e( 'Contact', 'marrow' ); ?></h3>
         <p><?php esc_html_e( '218 Dock Road, Portland, OR 97209', 'marrow' ); ?></p>
         <a class="tel" href="tel:+15035550148">+1 (503) 555-0148</a>
-        <p><a href="mailto:hello@marrow.example"><?php esc_html_e( 'hello@marrow.example', 'marrow' ); ?></a></p>
+        <p><a href="mailto:hello@example.com"><?php esc_html_e( 'hello@example.com', 'marrow' ); ?></a></p>
         <div class="social">
           <a href="#" aria-label="<?php esc_attr_e( 'Photos', 'marrow' ); ?>"><svg aria-hidden="true"><use href="#i-camera"/></svg></a>
           <a href="#" aria-label="<?php esc_attr_e( 'Videos', 'marrow' ); ?>"><svg aria-hidden="true"><use href="#i-play"/></svg></a>

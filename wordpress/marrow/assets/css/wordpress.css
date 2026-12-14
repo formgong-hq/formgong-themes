@@ -121,7 +121,7 @@ html:not(.menu-open) .mw-inner .hdr::before { transform: none; }
 .mw-content .mw-search { margin-top: 28px; }
 .mw-search .wp-block-search__inside-wrapper { align-items: center; gap: 10px; padding: 0; border: 0; }
 .mw-search input { flex: 1; min-width: 0; height: 52px; padding: 0 20px; border: 2px solid var(--line); border-radius: 50px; background: #fff; font: inherit; font-size: 16px; color: var(--ink); outline: none; }
-.mw-search input:focus { border-color: var(--ink); }
+.mw-search input:focus { border-color: var(--ink); outline: 2px solid var(--ink); outline-offset: 2px; }
 .mw-search button { flex: none; height: 52px; margin: 0; padding: 0 30px; border: 0; border-radius: 50px; background: var(--accent); color: var(--ink); font: 700 13px/1 var(--sans); letter-spacing: 1px; text-transform: uppercase; cursor: pointer; }
 .mw-search button:hover { background: var(--ink); color: #fff; }
 
@@ -130,3 +130,6 @@ html:not(.menu-open) .mw-inner .hdr::before { transform: none; }
 	.mw-page > .mw-comments { border-radius: 28px; }
 	.mw-prose, .mw-card-sum { font-size: 16px; }
 }
+
+/* The skip links land on <main> (tabindex="-1", see functions.php); it takes focus without showing a ring. */
+main[tabindex="-1"]:focus { outline: none; }
